@@ -91,4 +91,4 @@ A lightweight Windows desktop companion application for the **FNIRSI TMP-610S** 
 
 * **Author:** DeLLyCeM — [dellycem@hotmail.com](mailto:dellycem@hotmail.com) — [github.com/DeLLyCeM](https://github.com/DeLLyCeM)
 * **License:** Apache License 2.0 (see [LICENSE](LICENSE))
-* **Credits:** Protocol and UI design adapted for Windows from [geckopebble/fnirsi-remote](https://github.com/geckopebble/fnirsi-remote).
+* **Credits:** Protocol and UI design adapted for Windows from [geckopebble/fnirsi-remote](https://gitlab.com/geckopebble/fnirsi-remote).
