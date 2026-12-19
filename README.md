@@ -31,33 +31,16 @@ A lightweight Windows desktop companion application for the **FNIRSI TMP-610S** 
 * **Expandable Live Value Graph (`G`):** Attaches seamlessly below the main meter without altering the primary readout. Supports SI-normalized plotting across auto-range changes, `OL` gap handling, live `MIN / AVG / MAX` stats, interactive crosshair tooltips, `PAUSE` / `PAUSED` (`P`) freeze while logging continues in the background, selectable time windows (`30s`, `60s`, `5m`, `ALL`), and high-resolution `1200x500` PNG export (`Ctrl+Shift+G`).
 * **Timed & Continuous CSV Auto-Logging (`L`):** Choose preset durations (`5s`, `10s`, `15s`, `30s`, `1m`, `2m`, `5m`, `10m`) or `Until Stopped`, with a live countdown badge and optional **Auto-Save Graph PNG on Finish**.
 * **Compact & OBS-Friendly Layout:** Borderless by default (`Ctrl+Shift+T` toggles the title bar), draggable from the background, supports **Keep Window on Top**, and switches to a clean numeric-only **Compact Mode** when resized below `360x240` (minimum `160x60`).
-* **Slim Portable Executable:** Includes an optimized PyInstaller spec (`tmp610s_monitor.spec`) that strips unused Qt modules, plugins, and translation files for a smaller standalone `.exe`.
+* **Slim Portable Executable:** Includes an optimized PyInstaller spec that strips unused Qt modules, plugins, and translation files for a smaller standalone `.exe`.
 
 ---
 
 ## Quick Start
 
-### Option 1: Download Prebuilt Executable
+### Download Prebuilt Executable
 1. Download `TMP-610S Monitor.exe` from the [Releases](https://github.com/DeLLyCeM/TMP610S-Monitor-Windows/releases) page.
 2. Turn on your FNIRSI TMP-610S with Bluetooth enabled.
 3. Run `TMP-610S Monitor.exe` and click the Bluetooth icon (or press `Ctrl+K`) to connect.
-
-### Option 2: Run or Build from Source
-
-#### Requirements
-* Windows 10 / 11 with Bluetooth Low Energy support
-* Python 3.10 or newer
-
-#### Run Directly
-* Double-click **`run.bat`** to create `.venv`, install `PySide6` and `bleak`, and launch the app.
-* Double-click **`run_demo.bat`** to preview the UI, live graph, Comparator mode, and CSV logging offline without a meter connected.
-
-#### Build Standalone `.exe`
-Double-click **`build_exe.bat`**. This script will:
-1. Create a local virtual environment (`.venv`).
-2. Install runtime and build dependencies (`PySide6`, `bleak`, `pytest`, `pyinstaller`).
-3. Run the unit test suite (`pytest`).
-4. Build the slim single-file executable at `dist\TMP-610S Monitor.exe`.
 
 ---
 
