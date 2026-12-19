@@ -17,7 +17,8 @@ A lightweight Windows desktop companion application for the **FNIRSI TMP-610S** 
 <!--
 | Normal Mode & Live Graph | Comparator Mode (PASS / FAIL) |
 | :---: | :---: |
-| ![Normal Mode](screenshots/normal-graph.png) | ![Comparator Mode](screenshots/comparator.png) |
+| ![Normal Mode](screenshots/TMP-610S 2026-12-19 at 13.58.25.png) | ![Comparator Mode](screenshots/TMP-610S 2026-12-19 at 13.58.51.png) |
+| ![Normal Mode & Live Graph](screenshots/TMP-610S 2026-12-19 at 13.58.41.png) | ![Comparator Mode & Live Graph](screenshots/TMP-610S 2026-12-19 at 13.58.57.png) |
 -->
 
 ---
