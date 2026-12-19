@@ -13,13 +13,13 @@ A lightweight Windows desktop companion application for the **FNIRSI TMP-610S** 
 
 ## Screenshots
 
-<!-- Add your screenshots to a `screenshots/` folder and uncomment the lines below -->
-<!--
-| Normal Mode & Live Graph | Comparator Mode (PASS / FAIL) |
+| Normal Mode | Comparator Mode (PASS / FAIL) |
 | :---: | :---: |
-| ![Normal Mode](screenshots/TMP-610S 2026-12-19 at 13.58.25.png) | ![Comparator Mode](screenshots/TMP-610S 2026-12-19 at 13.58.51.png) |
-| ![Normal Mode & Live Graph](screenshots/TMP-610S 2026-12-19 at 13.58.41.png) | ![Comparator Mode & Live Graph](screenshots/TMP-610S 2026-12-19 at 13.58.57.png) |
--->
+| ![Normal Mode](Screenshots/TMP-610S%202026-12-19%20at%2013.58.25.png) | ![Comparator Mode](Screenshots/TMP-610S%202026-12-19%20at%2013.58.51.png) |
+
+| Normal Mode & Live Graph | Comparator Mode & Live Graph |
+| :---: | :---: |
+| ![Normal Mode & Live Graph](Screenshots/TMP-610S%202026-12-19%20at%2013.58.41.png) | ![Comparator Mode & Live Graph](Screenshots/TMP-610S%202026-12-19%20at%2013.58.57.png) |
 
 ---
 
